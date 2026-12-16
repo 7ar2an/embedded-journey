@@ -1,5 +1,3 @@
-*.o
-*.i
-*.s
-*.out
-build/
+taille
+tailles
+piege
